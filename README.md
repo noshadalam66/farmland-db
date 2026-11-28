@@ -73,3 +73,7 @@ the Phase 4 livestock market API.
 Migration 000017 adds the bakery, bread storage and its upgrade, and the bread supply
 contract to the existing farm and wallet schema. Existing farms start with
 zero bread. Apply the migration before deploying the bakery API.
+
+Migration 000018 permits road extensions, power stations, wastewater plants,
+and rowhouses in the town and its command receipts. It preserves existing
+settlements and should be applied before deploying the Phase 6 API.
