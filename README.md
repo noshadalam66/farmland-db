@@ -69,3 +69,7 @@ back at the end.
 Migration 000016 allows milk and egg sale receipts and credits from
 livestock sales in the existing wallet ledger. Apply it before deploying
 the Phase 4 livestock market API.
+
+Migration 000017 adds the bakery, bread storage and its upgrade, and the bread supply
+contract to the existing farm and wallet schema. Existing farms start with
+zero bread. Apply the migration before deploying the bakery API.
