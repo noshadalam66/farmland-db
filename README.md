@@ -65,3 +65,7 @@ After applying the migrations, run
 The check exercises the saved world lifecycle and verifies that duplicate
 worlds, missing leases, and missing artifacts are rejected. Its writes roll
 back at the end.
+
+Migration 000016 allows milk and egg sale receipts and credits from
+livestock sales in the existing wallet ledger. Apply it before deploying
+the Phase 4 livestock market API.
