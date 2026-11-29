@@ -80,3 +80,8 @@ settlements and should be applied before deploying the Phase 6 API.
 
 Migration 000019 adds parks and hospitals to the existing town building and
 construction receipt constraints. Apply it before the Phase 6 community API.
+
+Migration 000020 records starter parcel ownership and preserves the land
+and farm state of existing players. Older API versions can continue to
+insert owned farms during rollout. The updated API explicitly initializes
+new farms without a parcel.
