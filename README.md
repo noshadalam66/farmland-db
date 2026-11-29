@@ -85,3 +85,7 @@ Migration 000020 records starter parcel ownership and preserves the land
 and farm state of existing players. Older API versions can continue to
 insert owned farms during rollout. The updated API explicitly initializes
 new farms without a parcel.
+
+Migration 000021 adds private player profiles keyed by Firebase UID.
+Profiles can be saved before acquiring a starter parcel. The revision
+guards against lost updates across devices.
