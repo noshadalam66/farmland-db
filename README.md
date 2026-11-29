@@ -77,3 +77,6 @@ zero bread. Apply the migration before deploying the bakery API.
 Migration 000018 permits road extensions, power stations, wastewater plants,
 and rowhouses in the town and its command receipts. It preserves existing
 settlements and should be applied before deploying the Phase 6 API.
+
+Migration 000019 adds parks and hospitals to the existing town building and
+construction receipt constraints. Apply it before the Phase 6 community API.
