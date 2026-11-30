@@ -116,3 +116,10 @@ breedings. Apply it before deploying the Phase 4 API.
 Migration 000025 adds a second bakery completion time. Existing active
 batches keep their timer and start with an empty queue. Apply the
 migration before deploying the Phase 5 API.
+
+
+### Phase 6 rowhouse move-in
+
+Migration 000026 backfills existing rowhouse move-in times from construction
+timestamps. A new rowhouse can wait for essential services without starting
+its occupancy clock. Apply the migration before deploying the Phase 6 API.
