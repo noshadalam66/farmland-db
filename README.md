@@ -123,3 +123,9 @@ migration before deploying the Phase 5 API.
 Migration 000026 backfills existing rowhouse move-in times from construction
 timestamps. A new rowhouse can wait for essential services without starting
 its occupancy clock. Apply the migration before deploying the Phase 6 API.
+
+### Phase 9 parcel ownership
+
+Migration 000027 adds one ownership row per purchased parcel and world.
+The corresponding farm command uses the existing wallet ledger and replay
+rules. Apply the migration before deploying the parcel API.
