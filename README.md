@@ -109,3 +109,10 @@ Migration 000024 adds a per-cycle watering flag and a bounded production
 trait. Existing animals start unwatered with a neutral trait. The migration
 keeps animal identities, ancestry, active production timers, and pending
 breedings. Apply it before deploying the Phase 4 API.
+
+
+### Phase 5 bakery queue
+
+Migration 000025 adds a second bakery completion time. Existing active
+batches keep their timer and start with an empty queue. Apply the
+migration before deploying the Phase 5 API.
