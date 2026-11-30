@@ -93,3 +93,11 @@ guards against lost updates across devices.
 Migration 000022 adds an optional custom square width to world requests.
 The check constraint keeps it within 500–3000 metres and validates the
 corresponding tile layout. Existing preset worlds retain their boundaries.
+
+
+### Phase 3 crop care
+
+Migration 000023 adds crop treatment flags to starter and expansion plots.
+Existing crops keep their planting and maturity times and start with both
+flags cleared. Empty plots cannot retain treatments. Deploy the migration
+before deploying the crop-care API.
