@@ -89,3 +89,7 @@ new farms without a parcel.
 Migration 000021 adds private player profiles keyed by Firebase UID.
 Profiles can be saved before acquiring a starter parcel. The revision
 guards against lost updates across devices.
+
+Migration 000022 adds an optional custom square width to world requests.
+The check constraint keeps it within 500–3000 metres and validates the
+corresponding tile layout. Existing preset worlds retain their boundaries.
