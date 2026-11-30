@@ -101,3 +101,11 @@ Migration 000023 adds crop treatment flags to starter and expansion plots.
 Existing crops keep their planting and maturity times and start with both
 flags cleared. Empty plots cannot retain treatments. Deploy the migration
 before deploying the crop-care API.
+
+
+### Phase 4 livestock care
+
+Migration 000024 adds a per-cycle watering flag and a bounded production
+trait. Existing animals start unwatered with a neutral trait. The migration
+keeps animal identities, ancestry, active production timers, and pending
+breedings. Apply it before deploying the Phase 4 API.
