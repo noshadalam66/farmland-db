@@ -135,3 +135,23 @@ rules. Apply the migration before deploying the parcel API.
 Migration 000028 adds one optional next crop to each existing plot.
 Already planted crops keep their dates and treatments. The queued crop
 starts in the same transaction as the current crop's successful harvest.
+
+### Phase 10 bulk field commands
+
+Migration 000029 accepts bulk planting and harvest receipts and indexes
+both forms of harvest for leaderboard scoring. Apply it before deploying
+the bulk-field API. Existing crop data and receipts are preserved.
+
+Migrations 000030 and 000031 extend the crop catalogue and persist
+per-field irrigation and previous-crop history. They preserve existing
+inventory, planting timers, and queued crops.
+
+Migration 000032 records seed batches and prepaid queues on both plots and
+adds ledger reasons for seed purchases and refunds. Existing queues start
+with a zero reservation and can still be harvested into the next crop.
+Migration 000033 records whether a farmhand was used on the current crop
+and permits farmhand commands and wallet debits.
+
+Migration 000034 adds plot nutrients and pest treatment. Existing fields
+start with 75% nutrients. Migration 000035 adds farm-wide tractor ownership
+and the corresponding purchase command and wallet reason.
