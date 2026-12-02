@@ -141,3 +141,7 @@ starts in the same transaction as the current crop's successful harvest.
 Migration 000029 accepts bulk planting and harvest receipts and indexes
 both forms of harvest for leaderboard scoring. Apply it before deploying
 the bulk-field API. Existing crop data and receipts are preserved.
+
+Migrations 000030 and 000031 extend the crop catalogue and persist
+per-field irrigation and previous-crop history. They preserve existing
+inventory, planting timers, and queued crops.
