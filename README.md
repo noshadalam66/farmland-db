@@ -155,3 +155,9 @@ and permits farmhand commands and wallet debits.
 Migration 000034 adds plot nutrients and pest treatment. Existing fields
 start with 75% nutrients. Migration 000035 adds farm-wide tractor ownership
 and the corresponding purchase command and wallet reason.
+
+Migration 000036 stores crop-quality lots and consumes the oldest stock on
+every inventory decrease, including sales, milling and orders. Existing
+stock remains standard grade. Migration 000037 registers current crop,
+animal, breeding, mill and bakery timers, including the queued bakery slot,
+and backfills timers already present when the migration runs.
