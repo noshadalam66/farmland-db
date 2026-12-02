@@ -129,3 +129,9 @@ its occupancy clock. Apply the migration before deploying the Phase 6 API.
 Migration 000027 adds one ownership row per purchased parcel and world.
 The corresponding farm command uses the existing wallet ledger and replay
 rules. Apply the migration before deploying the parcel API.
+
+### Phase 10 field queue
+
+Migration 000028 adds one optional next crop to each existing plot.
+Already planted crops keep their dates and treatments. The queued crop
+starts in the same transaction as the current crop's successful harvest.
