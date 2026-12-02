@@ -151,3 +151,7 @@ adds ledger reasons for seed purchases and refunds. Existing queues start
 with a zero reservation and can still be harvested into the next crop.
 Migration 000033 records whether a farmhand was used on the current crop
 and permits farmhand commands and wallet debits.
+
+Migration 000034 adds plot nutrients and pest treatment. Existing fields
+start with 75% nutrients. Migration 000035 adds farm-wide tractor ownership
+and the corresponding purchase command and wallet reason.
