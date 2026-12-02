@@ -145,3 +145,9 @@ the bulk-field API. Existing crop data and receipts are preserved.
 Migrations 000030 and 000031 extend the crop catalogue and persist
 per-field irrigation and previous-crop history. They preserve existing
 inventory, planting timers, and queued crops.
+
+Migration 000032 records seed batches and prepaid queues on both plots and
+adds ledger reasons for seed purchases and refunds. Existing queues start
+with a zero reservation and can still be harvested into the next crop.
+Migration 000033 records whether a farmhand was used on the current crop
+and permits farmhand commands and wallet debits.
