@@ -135,3 +135,9 @@ rules. Apply the migration before deploying the parcel API.
 Migration 000028 adds one optional next crop to each existing plot.
 Already planted crops keep their dates and treatments. The queued crop
 starts in the same transaction as the current crop's successful harvest.
+
+### Phase 10 bulk field commands
+
+Migration 000029 accepts bulk planting and harvest receipts and indexes
+both forms of harvest for leaderboard scoring. Apply it before deploying
+the bulk-field API. Existing crop data and receipts are preserved.
