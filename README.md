@@ -192,3 +192,7 @@ its quantities and has no assigned expiry.
 Migration 000046 extends settlement construction receipts and buildings
 with the city catalogue. Apartments share the delayed move-in column
 with rowhouses. Existing buildings keep their recorded move-in dates.
+
+Migration 000047 adds construction sites and one city operating payment
+per UTC week. Existing starter buildings keep their move-in records and
+have no assigned site. Construction receipts record the selected site.
