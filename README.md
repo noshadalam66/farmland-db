@@ -166,3 +166,8 @@ Phase 11 migrations 000038–000040 expand the livestock catalogue, add
 wool and veterinary care, and persist hatchery ownership, prepared feed,
 automated cycles and breeding timestamps. Existing animals start at 80%
 health. Known offspring dates are backfilled from their acquisition records.
+
+Migration 000041 adds the meat processor, livestock retirement timestamps
+and four bounded trait scores. Its ancestry index is backfilled for existing
+animals and updated when offspring records are created. Processed animals
+keep their permanent identities and family relationships.
