@@ -188,3 +188,7 @@ within the same transaction.
 Migration 000045 adds retail, wholesale and export entries to the existing
 daily order keys and adds perishable factory lots. Existing stock keeps
 its quantities and has no assigned expiry.
+
+Migration 000046 extends settlement construction receipts and buildings
+with the city catalogue. Apartments share the delayed move-in column
+with rowhouses. Existing buildings keep their recorded move-in dates.
