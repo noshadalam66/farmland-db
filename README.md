@@ -184,3 +184,7 @@ outputs and deadlines.
 Migration 000044 backfills UTC-day financial totals and crop sale counts
 from the existing wallet ledger. New wallet entries update their rollups
 within the same transaction.
+
+Migration 000045 adds retail, wholesale and export entries to the existing
+daily order keys and adds perishable factory lots. Existing stock keeps
+its quantities and has no assigned expiry.
