@@ -171,3 +171,12 @@ Migration 000041 adds the meat processor, livestock retirement timestamps
 and four bounded trait scores. Its ancestry index is backfilled for existing
 animals and updated when offspring records are created. Processed animals
 keep their permanent identities and family relationships.
+
+Migration 000042 adds owned factories, ordered production batches, factory
+stock and receipt keys. Factory batches register with the existing
+simulation timer queue and remove their timer when collected.
+
+Migration 000043 adds facility services, factory tier and wear, a batch
+quality marker, and hides from livestock processing. Existing factories
+start at tier one with zero wear. Existing queued batches retain their
+outputs and deadlines.
