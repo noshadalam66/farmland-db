@@ -161,3 +161,8 @@ every inventory decrease, including sales, milling and orders. Existing
 stock remains standard grade. Migration 000037 registers current crop,
 animal, breeding, mill and bakery timers, including the queued bakery slot,
 and backfills timers already present when the migration runs.
+
+Phase 11 migrations 000038–000040 expand the livestock catalogue, add
+wool and veterinary care, and persist hatchery ownership, prepared feed,
+automated cycles and breeding timestamps. Existing animals start at 80%
+health. Known offspring dates are backfilled from their acquisition records.
