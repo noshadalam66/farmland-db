@@ -200,3 +200,7 @@ have no assigned site. Construction receipts record the selected site.
 Migration 000048 backfills progression from successful command receipts that
 include a server timestamp. New successful receipts record progression
 within the command transaction. Retries replay the receipt without awarding XP again.
+
+Migration 000049 adds prestige, new-account progression gates and a unique
+reward receipt per UTC season. Existing farms retain access to features
+available before the progression gates were introduced.
