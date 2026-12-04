@@ -204,3 +204,10 @@ within the command transaction. Retries replay the receipt without awarding XP a
 Migration 000049 adds prestige, new-account progression gates and a unique
 reward receipt per UTC season. Existing farms retain access to features
 available before the progression gates were introduced.
+
+Migration 000050 adds the opt-in empire leaderboard score view. Public
+API entries expose generated aliases instead of account identifiers.
+
+Migration 000051 records one UTC publication per day and its category
+scores. The exclusion view combines review holds with recent impossible
+harvest counts. Both live and historical reads apply current visibility.
