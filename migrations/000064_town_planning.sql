@@ -7,8 +7,8 @@ ALTER TABLE farm_town_buildings ADD COLUMN rotation smallint NOT NULL DEFAULT 0,
     ADD CHECK (rotation IN (0, 90, 180, 270) AND (rotation = 0 OR site_code IS NOT NULL));
 
 ALTER TABLE starter_farm_commands
-    DROP CONSTRAINT starter_farm_commands_town_site_check,
-    ADD CHECK (town_site IS NULL OR action IN ('build_town', 'zone_town_site')),
+    DROP CONSTRAINT starter_farm_commands_check,
+    ADD CONSTRAINT starter_farm_commands_town_site_check CHECK (town_site IS NULL OR action IN ('build_town', 'zone_town_site')),
     ADD COLUMN town_zone text,
     ADD COLUMN town_rotation smallint NOT NULL DEFAULT 0,
     ADD CHECK ((town_zone IS NOT NULL) = (action = 'zone_town_site')),
