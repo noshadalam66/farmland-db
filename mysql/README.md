@@ -1,0 +1,22 @@
+# FarmLand database for cPanel
+
+The schema reflects PostgreSQL migrations through 000069. The SQL has been tested on MariaDB 11.8.9. Check the database server version in phpMyAdmin before importing.
+
+## Existing cPanel database
+
+If you already imported the FarmLand table-only MySQL file, back up that database and select it in phpMyAdmin. Import each file below once, in order:
+
+1. `views.sql`
+2. `account.sql`
+3. `economy.sql`
+4. `crop-quality.sql`
+5. `timers.sql`
+6. `production.sql`
+
+These files install views, account locking, and game routines and triggers. Existing player rows are preserved. Installing triggers does not replay earlier writes. The upgrade assumes the database has had no gameplay since the table-only import.
+
+## Empty database
+
+Create and select an empty database. Import `schema.sql` once, then import the six files above in the same order. The importing account needs privileges to create tables, views, routines and triggers. For shared hosting, consult the provider if those privileges are unavailable.
+
+This is a schema installation. Moving existing PostgreSQL player data requires a separate export and import.
