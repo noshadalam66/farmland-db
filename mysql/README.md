@@ -20,3 +20,9 @@ These files install views, account locking, and game routines and triggers. Exis
 Create and select an empty database. Import `schema.sql` once, then import the six files above in the same order. The importing account needs privileges to create tables, views, routines and triggers. For shared hosting, consult the provider if those privileges are unavailable.
 
 This is a schema installation. Moving existing PostgreSQL player data requires a separate export and import.
+
+## Farm-name onboarding
+
+Import `farm-registration.sql` into the existing FarmLand database before
+deploying the farm-name onboarding API. It adds a table for unique public
+farm IDs. Existing saves and their authenticated owner IDs stay intact.
