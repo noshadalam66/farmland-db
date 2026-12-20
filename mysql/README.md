@@ -33,3 +33,11 @@ Import `town-routes-public-avatars.sql` before deploying the matching API.
 It can run on an existing database or after a fresh schema installation. The
 import adds two tables and preserves existing profiles, saves, and town sites.
 Deleting the corresponding world or profile also removes its routes or avatar.
+
+## Seed and construction supplies
+
+Import `production-inventory.sql` before deploying the supply-inventory API.
+It creates stock, queue-reservation and purchase-detail tables and extends the
+existing command and wallet constraints. Existing harvests and receipts are
+preserved. Existing farms start with empty new supply stock and their existing
+coin-funded crop queues continue to work.
