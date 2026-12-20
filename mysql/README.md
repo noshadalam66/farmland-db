@@ -26,3 +26,10 @@ This is a schema installation. Moving existing PostgreSQL player data requires a
 Import `farm-registration.sql` into the existing FarmLand database before
 deploying the farm-name onboarding API. It adds a table for unique public
 farm IDs. Existing saves and their authenticated owner IDs stay intact.
+
+## Geographic town routes and public avatars
+
+Import `town-routes-public-avatars.sql` before deploying the matching API.
+It can run on an existing database or after a fresh schema installation. The
+import adds two tables and preserves existing profiles, saves, and town sites.
+Deleting the corresponding world or profile also removes its routes or avatar.
