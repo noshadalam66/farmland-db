@@ -41,3 +41,9 @@ It creates stock, queue-reservation and purchase-detail tables and extends the
 existing command and wallet constraints. Existing harvests and receipts are
 preserved. Existing farms start with empty new supply stock and their existing
 coin-funded crop queues continue to work.
+
+## Terrain worker progress
+
+Import `terrain-generation-stage.sql` before deploying the API and terrain
+worker that publish generation milestones. The nullable field preserves
+existing worlds and can be imported again safely.
