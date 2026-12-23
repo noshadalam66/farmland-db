@@ -27,9 +27,9 @@ DETERMINISTIC NO SQL
 RETURN CASE
     WHEN action_code IN ('harvest', 'harvest_both') THEN 'farming'
     WHEN action_code IN ('collect_animal', 'collect_offspring') THEN 'livestock'
-    WHEN action_code IN ('collect_flour', 'collect_bread', 'collect_factory_batch') THEN 'industry'
+    WHEN action_code IN ('collect_flour', 'collect_bread', 'collect_factory_batch', 'collect_kitchen') THEN 'industry'
     WHEN action_code IN ('build_town', 'pay_city_services') THEN 'settlement'
-    WHEN action_code = 'fulfil_town_order' THEN 'trade'
+    WHEN action_code IN ('fulfil_town_order', 'deliver_order') THEN 'trade'
     WHEN action_code IN ('buy_starter_parcel', 'buy_parcel', 'buy_world_parcel') THEN 'exploration'
     WHEN action_code IN ('install_irrigation', 'treat_pests', 'treat_animal') THEN 'sustainability'
 END//
