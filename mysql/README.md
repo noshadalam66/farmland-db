@@ -47,3 +47,10 @@ coin-funded crop queues continue to work.
 Import `terrain-generation-stage.sql` before deploying the API and terrain
 worker that publish generation milestones. The nullable field preserves
 existing worlds and can be imported again safely.
+
+## Bought animal feed
+
+Import `animal-feed.sql` after `production-inventory.sql` and before deploying
+the API that lets players pay coins to feed an animal. It adds the
+`animal_feed_purchase` wallet category. Existing wallet entries are unchanged,
+and the file can be imported again safely.
