@@ -64,3 +64,14 @@ wooden fences. It adds the nullable `starter_farms.farm_layout` and
 `place_farm_item` and `build_fence` commands, and the `field_expansion` and
 `fence_purchase` wallet categories. Existing farms keep the default layout, and
 the file can be imported again safely.
+
+## Farm kitchen and order board
+
+Import `kitchen-orders.sql` after `farm-layout.sql` and before deploying the API
+with the farm kitchen and the order board. It adds the nullable
+`starter_farms.farm_kitchen` and `starter_farms.farm_orders` columns, the
+`buy_kitchen`, `cook`, `collect_kitchen`, `deliver_order` and `discard_order`
+commands, the `kitchen_purchase` and `farm_order` wallet categories, and counts
+`collect_kitchen` as industry and `deliver_order` as trade for XP. Kitchen and
+order commands keep their request in `starter_farm_commands.layout_request`.
+The file can be imported again safely.
