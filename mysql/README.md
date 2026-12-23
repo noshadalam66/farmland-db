@@ -54,3 +54,13 @@ Import `animal-feed.sql` after `production-inventory.sql` and before deploying
 the API that lets players pay coins to feed an animal. It adds the
 `animal_feed_purchase` wallet category. Existing wallet entries are unchanged,
 and the file can be imported again safely.
+
+## Farm layout
+
+Import `farm-layout.sql` after `animal-feed.sql` and before deploying the API
+that lets players reshape fields, move buildings and pastures, and build
+wooden fences. It adds the nullable `starter_farms.farm_layout` and
+`starter_farm_commands.layout_request` columns, the `shape_field`,
+`place_farm_item` and `build_fence` commands, and the `field_expansion` and
+`fence_purchase` wallet categories. Existing farms keep the default layout, and
+the file can be imported again safely.
