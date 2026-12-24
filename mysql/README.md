@@ -75,3 +75,11 @@ commands, the `kitchen_purchase` and `farm_order` wallet categories, and counts
 `collect_kitchen` as industry and `deliver_order` as trade for XP. Kitchen and
 order commands keep their request in `starter_farm_commands.layout_request`.
 The file can be imported again safely.
+
+## Daily login reward
+
+Import `daily-reward.sql` after `kitchen-orders.sql` and before deploying the
+API with the daily login reward. It allows the `claim_daily_reward` command,
+which records the UTC day it was claimed for, and the `login_reward` wallet
+category. Existing commands and wallet entries are unchanged, and the file
+can be imported again safely.
